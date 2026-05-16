@@ -7,7 +7,7 @@ This project demonstrates 9 different webpage layouts using CSS Grid. It is buil
 ## 🚀 Live Demo
 
 - GitHub Repository: https://github.com/ashirkhan99/Grid-Layouts-Basic  
-- Vercel Deployment: # 9 CSS Grid Layouts Project
+- Netlify Deployment : https://girdlayout.netlify.app/
 
 This project demonstrates 9 different webpage layouts using CSS Grid. It is built using HTML5 and CSS3 and focuses on mastering modern layout techniques.
 
